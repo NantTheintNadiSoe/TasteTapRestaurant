@@ -1,42 +1,63 @@
-# AdminHub Dashboard
+# TasteTap Restaurant
 
-Welcome to the AdminHub Dashboard repository!
+TasteTap Restaurant is a PHP-based web application for browsing restaurant menus, making table reservations, placing food orders, and managing restaurant operations through an admin/staff dashboard.
 
-AdminHub Dashboard is a sleek and modern dashboard design created using HTML, CSS, and JavaScript. This repository contains the source code for the AdminHub Dashboard.
+## Overview
+
+This project is designed for a restaurant website where customers can:
+
+- browse menu categories and food items
+- create an account and log in
+- make table reservations
+- place food orders
+- submit feedback
+- view restaurant information and services
+
+The system also provides an admin/staff dashboard for managing restaurant data and generating reports.
 
 ## Features
 
-- Responsive layout for desktop and mobile devices
-- Elegant design with intuitive navigation
-- Charts and graphs for data visualization
-- Customizable and easy to integrate into web applications
-
-## Preview
-
-![AdminHub Dashboard Preview](dashboard-preview.png)
-
-## Getting Started
-
-To get started with AdminHub Dashboard, follow these steps:
-
-1. Clone this repository: `git clone https://github.com/fajarnurwahid/adminhub.git`
-2. Open the `index.html` file in your web browser to view the dashboard.
+- Customer registration and login
+- Menu type browsing and food item display
+- Online reservation system with reservation code generation
+- Customer feedback form
+- Staff dashboard with protected access
+- Menu management: menu types and food items
+- Reservation, order, and delivery reporting
+- Responsive Bootstrap-based frontend
 
 ## Technologies Used
 
-- HTML
-- CSS
-- JavaScript
+- PHP
+- MySQL
+- HTML, CSS, and JavaScript
+- Bootstrap
 
-## Contributing
 
-Contributions are welcome! If you have any suggestions, improvements, or bug fixes, feel free to open an issue or submit a pull request.
+## Installation
 
-## License
+1. Place the project folder inside the XAMPP `htdocs` directory.
+2. Start Apache and MySQL from the XAMPP Control Panel.
+3. Create a database named `restaurant_db`.
+4. Import the provided SQL database file (if available).
+5. Update the database connection settings in `connect.php` if needed.
+6. Open the project in your browser:
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+```
+http://localhost/TasteTapRestaurant/
+```
 
-## Acknowledgements
 
-Special thanks to [Fajarnurwahid](https://github.com/fajarnurwahid) for creating and sharing the AdminHub Dashboard.
+## Project Structure
+
+- index.php - public landing page and menu display
+- connect.php - database connection settings
+- customer.php - customer registration page
+- customerlogin.php - customer login page
+- customerlogout.php - customer logout
+- reservation.php - reservation booking page
+- menuview.php - menu browsing page
+- dashboard.php - staff/admin dashboard
+- food.php and menutype.php - food and menu management pages
+- customerfeedback.php - feedback submission page
 
